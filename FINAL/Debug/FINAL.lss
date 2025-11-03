@@ -1,0 +1,501 @@
+
+FINAL.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .data         00000012  00800100  000002a2  00000336  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  1 .text         000002a2  00000000  00000000  00000094  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .bss          00000004  00800112  00800112  00000348  2**0
+                  ALLOC
+  3 .comment      00000030  00000000  00000000  00000348  2**0
+                  CONTENTS, READONLY
+  4 .note.gnu.avr.deviceinfo 0000003c  00000000  00000000  00000378  2**2
+                  CONTENTS, READONLY
+  5 .debug_aranges 00000050  00000000  00000000  000003b4  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  6 .debug_info   00000a5c  00000000  00000000  00000404  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  7 .debug_abbrev 0000089d  00000000  00000000  00000e60  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .debug_line   000003e3  00000000  00000000  000016fd  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_frame  000000b0  00000000  00000000  00001ae0  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_str    00000437  00000000  00000000  00001b90  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_loc    00000222  00000000  00000000  00001fc7  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_ranges 00000040  00000000  00000000  000021e9  2**0
+                  CONTENTS, READONLY, DEBUGGING
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+   0:	52 c0       	rjmp	.+164    	; 0xa6 <__ctors_end>
+   2:	00 00       	nop
+   4:	6d c0       	rjmp	.+218    	; 0xe0 <__bad_interrupt>
+   6:	00 00       	nop
+   8:	6b c0       	rjmp	.+214    	; 0xe0 <__bad_interrupt>
+   a:	00 00       	nop
+   c:	69 c0       	rjmp	.+210    	; 0xe0 <__bad_interrupt>
+   e:	00 00       	nop
+  10:	67 c0       	rjmp	.+206    	; 0xe0 <__bad_interrupt>
+  12:	00 00       	nop
+  14:	65 c0       	rjmp	.+202    	; 0xe0 <__bad_interrupt>
+  16:	00 00       	nop
+  18:	63 c0       	rjmp	.+198    	; 0xe0 <__bad_interrupt>
+  1a:	00 00       	nop
+  1c:	61 c0       	rjmp	.+194    	; 0xe0 <__bad_interrupt>
+  1e:	00 00       	nop
+  20:	5f c0       	rjmp	.+190    	; 0xe0 <__bad_interrupt>
+  22:	00 00       	nop
+  24:	5d c0       	rjmp	.+186    	; 0xe0 <__bad_interrupt>
+  26:	00 00       	nop
+  28:	5b c0       	rjmp	.+182    	; 0xe0 <__bad_interrupt>
+  2a:	00 00       	nop
+  2c:	59 c0       	rjmp	.+178    	; 0xe0 <__bad_interrupt>
+  2e:	00 00       	nop
+  30:	57 c0       	rjmp	.+174    	; 0xe0 <__bad_interrupt>
+  32:	00 00       	nop
+  34:	55 c0       	rjmp	.+170    	; 0xe0 <__bad_interrupt>
+  36:	00 00       	nop
+  38:	53 c0       	rjmp	.+166    	; 0xe0 <__bad_interrupt>
+  3a:	00 00       	nop
+  3c:	51 c0       	rjmp	.+162    	; 0xe0 <__bad_interrupt>
+  3e:	00 00       	nop
+  40:	9e c0       	rjmp	.+316    	; 0x17e <__vector_16>
+  42:	00 00       	nop
+  44:	4d c0       	rjmp	.+154    	; 0xe0 <__bad_interrupt>
+  46:	00 00       	nop
+  48:	4b c0       	rjmp	.+150    	; 0xe0 <__bad_interrupt>
+  4a:	00 00       	nop
+  4c:	49 c0       	rjmp	.+146    	; 0xe0 <__bad_interrupt>
+  4e:	00 00       	nop
+  50:	47 c0       	rjmp	.+142    	; 0xe0 <__bad_interrupt>
+  52:	00 00       	nop
+  54:	45 c0       	rjmp	.+138    	; 0xe0 <__bad_interrupt>
+  56:	00 00       	nop
+  58:	43 c0       	rjmp	.+134    	; 0xe0 <__bad_interrupt>
+  5a:	00 00       	nop
+  5c:	41 c0       	rjmp	.+130    	; 0xe0 <__bad_interrupt>
+  5e:	00 00       	nop
+  60:	3f c0       	rjmp	.+126    	; 0xe0 <__bad_interrupt>
+  62:	00 00       	nop
+  64:	3d c0       	rjmp	.+122    	; 0xe0 <__bad_interrupt>
+  66:	00 00       	nop
+  68:	3b c0       	rjmp	.+118    	; 0xe0 <__bad_interrupt>
+  6a:	00 00       	nop
+  6c:	39 c0       	rjmp	.+114    	; 0xe0 <__bad_interrupt>
+  6e:	00 00       	nop
+  70:	37 c0       	rjmp	.+110    	; 0xe0 <__bad_interrupt>
+  72:	00 00       	nop
+  74:	35 c0       	rjmp	.+106    	; 0xe0 <__bad_interrupt>
+  76:	00 00       	nop
+  78:	33 c0       	rjmp	.+102    	; 0xe0 <__bad_interrupt>
+  7a:	00 00       	nop
+  7c:	31 c0       	rjmp	.+98     	; 0xe0 <__bad_interrupt>
+  7e:	00 00       	nop
+  80:	2f c0       	rjmp	.+94     	; 0xe0 <__bad_interrupt>
+  82:	00 00       	nop
+  84:	2d c0       	rjmp	.+90     	; 0xe0 <__bad_interrupt>
+  86:	00 00       	nop
+  88:	2b c0       	rjmp	.+86     	; 0xe0 <__bad_interrupt>
+  8a:	00 00       	nop
+  8c:	fc 00       	.word	0x00fc	; ????
+  8e:	0a 01       	movw	r0, r20
+  90:	0c 01       	movw	r0, r24
+  92:	0a 01       	movw	r0, r20
+  94:	fe 00       	.word	0x00fe	; ????
+  96:	00 01       	movw	r0, r0
+  98:	0a 01       	movw	r0, r20
+  9a:	02 01       	movw	r0, r4
+  9c:	0a 01       	movw	r0, r20
+  9e:	04 01       	movw	r0, r8
+  a0:	0a 01       	movw	r0, r20
+  a2:	06 01       	movw	r0, r12
+  a4:	08 01       	movw	r0, r16
+
+000000a6 <__ctors_end>:
+  a6:	11 24       	eor	r1, r1
+  a8:	1f be       	out	0x3f, r1	; 63
+  aa:	cf ef       	ldi	r28, 0xFF	; 255
+  ac:	d0 e1       	ldi	r29, 0x10	; 16
+  ae:	de bf       	out	0x3e, r29	; 62
+  b0:	cd bf       	out	0x3d, r28	; 61
+
+000000b2 <__do_copy_data>:
+  b2:	11 e0       	ldi	r17, 0x01	; 1
+  b4:	a0 e0       	ldi	r26, 0x00	; 0
+  b6:	b1 e0       	ldi	r27, 0x01	; 1
+  b8:	e2 ea       	ldi	r30, 0xA2	; 162
+  ba:	f2 e0       	ldi	r31, 0x02	; 2
+  bc:	00 e0       	ldi	r16, 0x00	; 0
+  be:	0b bf       	out	0x3b, r16	; 59
+  c0:	02 c0       	rjmp	.+4      	; 0xc6 <__do_copy_data+0x14>
+  c2:	07 90       	elpm	r0, Z+
+  c4:	0d 92       	st	X+, r0
+  c6:	a2 31       	cpi	r26, 0x12	; 18
+  c8:	b1 07       	cpc	r27, r17
+  ca:	d9 f7       	brne	.-10     	; 0xc2 <__do_copy_data+0x10>
+
+000000cc <__do_clear_bss>:
+  cc:	21 e0       	ldi	r18, 0x01	; 1
+  ce:	a2 e1       	ldi	r26, 0x12	; 18
+  d0:	b1 e0       	ldi	r27, 0x01	; 1
+  d2:	01 c0       	rjmp	.+2      	; 0xd6 <.do_clear_bss_start>
+
+000000d4 <.do_clear_bss_loop>:
+  d4:	1d 92       	st	X+, r1
+
+000000d6 <.do_clear_bss_start>:
+  d6:	a6 31       	cpi	r26, 0x16	; 22
+  d8:	b2 07       	cpc	r27, r18
+  da:	e1 f7       	brne	.-8      	; 0xd4 <.do_clear_bss_loop>
+  dc:	9f d0       	rcall	.+318    	; 0x21c <main>
+  de:	df c0       	rjmp	.+446    	; 0x29e <_exit>
+
+000000e0 <__bad_interrupt>:
+  e0:	8f cf       	rjmp	.-226    	; 0x0 <__vectors>
+
+000000e2 <putchar0>:
+volatile int tone = SILENT;
+volatile int state = OFF;
+
+void putchar0(char c)
+{
+	while (!(UCSR0A & 0x20));
+  e2:	5d 9b       	sbis	0x0b, 5	; 11
+  e4:	fe cf       	rjmp	.-4      	; 0xe2 <putchar0>
+	UDR0 = c;
+  e6:	8c b9       	out	0x0c, r24	; 12
+  e8:	08 95       	ret
+
+000000ea <put_hex>:
+}
+
+void put_hex(uint8_t byte)
+{
+  ea:	1f 93       	push	r17
+  ec:	cf 93       	push	r28
+  ee:	df 93       	push	r29
+  f0:	cd b7       	in	r28, 0x3d	; 61
+  f2:	de b7       	in	r29, 0x3e	; 62
+  f4:	61 97       	sbiw	r28, 0x11	; 17
+  f6:	0f b6       	in	r0, 0x3f	; 63
+  f8:	f8 94       	cli
+  fa:	de bf       	out	0x3e, r29	; 62
+  fc:	0f be       	out	0x3f, r0	; 63
+  fe:	cd bf       	out	0x3d, r28	; 61
+ 100:	18 2f       	mov	r17, r24
+	char hex[] = "0123456789ABCDEF";
+ 102:	81 e1       	ldi	r24, 0x11	; 17
+ 104:	e0 e0       	ldi	r30, 0x00	; 0
+ 106:	f1 e0       	ldi	r31, 0x01	; 1
+ 108:	de 01       	movw	r26, r28
+ 10a:	11 96       	adiw	r26, 0x01	; 1
+ 10c:	01 90       	ld	r0, Z+
+ 10e:	0d 92       	st	X+, r0
+ 110:	8a 95       	dec	r24
+ 112:	e1 f7       	brne	.-8      	; 0x10c <put_hex+0x22>
+	putchar0(hex[(byte >> 4) & 0x0F]);
+ 114:	81 2f       	mov	r24, r17
+ 116:	82 95       	swap	r24
+ 118:	8f 70       	andi	r24, 0x0F	; 15
+ 11a:	e1 e0       	ldi	r30, 0x01	; 1
+ 11c:	f0 e0       	ldi	r31, 0x00	; 0
+ 11e:	ec 0f       	add	r30, r28
+ 120:	fd 1f       	adc	r31, r29
+ 122:	e8 0f       	add	r30, r24
+ 124:	f1 1d       	adc	r31, r1
+ 126:	80 81       	ld	r24, Z
+ 128:	dc df       	rcall	.-72     	; 0xe2 <putchar0>
+	putchar0(hex[byte & 0x0F]);
+ 12a:	1f 70       	andi	r17, 0x0F	; 15
+ 12c:	e1 e0       	ldi	r30, 0x01	; 1
+ 12e:	f0 e0       	ldi	r31, 0x00	; 0
+ 130:	ec 0f       	add	r30, r28
+ 132:	fd 1f       	adc	r31, r29
+ 134:	e1 0f       	add	r30, r17
+ 136:	f1 1d       	adc	r31, r1
+ 138:	80 81       	ld	r24, Z
+ 13a:	d3 df       	rcall	.-90     	; 0xe2 <putchar0>
+	putchar0('\n');
+ 13c:	8a e0       	ldi	r24, 0x0A	; 10
+ 13e:	d1 df       	rcall	.-94     	; 0xe2 <putchar0>
+	putchar0('\r');
+ 140:	8d e0       	ldi	r24, 0x0D	; 13
+ 142:	cf df       	rcall	.-98     	; 0xe2 <putchar0>
+ 144:	61 96       	adiw	r28, 0x11	; 17
+}
+ 146:	0f b6       	in	r0, 0x3f	; 63
+ 148:	f8 94       	cli
+ 14a:	de bf       	out	0x3e, r29	; 62
+ 14c:	0f be       	out	0x3f, r0	; 63
+ 14e:	cd bf       	out	0x3d, r28	; 61
+ 150:	df 91       	pop	r29
+ 152:	cf 91       	pop	r28
+ 154:	1f 91       	pop	r17
+ 156:	08 95       	ret
+
+00000158 <uart1_init>:
+ 158:	10 92 98 00 	sts	0x0098, r1	; 0x800098 <__TEXT_REGION_LENGTH__+0x7e0098>
+
+void uart1_init(void)
+{
+	UBRR1H = 0;
+	UBRR1L = 31; // 31250bps
+ 15c:	8f e1       	ldi	r24, 0x1F	; 31
+ 15e:	80 93 99 00 	sts	0x0099, r24	; 0x800099 <__TEXT_REGION_LENGTH__+0x7e0099>
+	UCSR1B = (1 << RXEN1);
+ 162:	80 e1       	ldi	r24, 0x10	; 16
+ 164:	80 93 9a 00 	sts	0x009A, r24	; 0x80009a <__TEXT_REGION_LENGTH__+0x7e009a>
+	UCSR1C = (1 << UCSZ11) | (1 << UCSZ10);
+ 168:	86 e0       	ldi	r24, 0x06	; 6
+ 16a:	80 93 9d 00 	sts	0x009D, r24	; 0x80009d <__TEXT_REGION_LENGTH__+0x7e009d>
+ 16e:	08 95       	ret
+
+00000170 <uart1_receive>:
+}
+
+uint8_t uart1_receive(void)
+{
+	while (!(UCSR1A & (1 << RXC1)));
+ 170:	80 91 9b 00 	lds	r24, 0x009B	; 0x80009b <__TEXT_REGION_LENGTH__+0x7e009b>
+ 174:	88 23       	and	r24, r24
+ 176:	e4 f7       	brge	.-8      	; 0x170 <uart1_receive>
+	return UDR1;
+ 178:	80 91 9c 00 	lds	r24, 0x009C	; 0x80009c <__TEXT_REGION_LENGTH__+0x7e009c>
+}
+ 17c:	08 95       	ret
+
+0000017e <__vector_16>:
+
+ISR(TIMER0_OVF_vect)
+{
+ 17e:	1f 92       	push	r1
+ 180:	0f 92       	push	r0
+ 182:	0f b6       	in	r0, 0x3f	; 63
+ 184:	0f 92       	push	r0
+ 186:	11 24       	eor	r1, r1
+ 188:	8f 93       	push	r24
+ 18a:	9f 93       	push	r25
+	if (tone == SILENT) {
+ 18c:	80 91 14 01 	lds	r24, 0x0114	; 0x800114 <tone>
+ 190:	90 91 15 01 	lds	r25, 0x0115	; 0x800115 <tone+0x1>
+ 194:	89 2b       	or	r24, r25
+ 196:	21 f4       	brne	.+8      	; 0x1a0 <__vector_16+0x22>
+		PORTB &= ~(1 << PB4);
+ 198:	88 b3       	in	r24, 0x18	; 24
+ 19a:	8f 7e       	andi	r24, 0xEF	; 239
+ 19c:	88 bb       	out	0x18, r24	; 24
+		return;
+ 19e:	1c c0       	rjmp	.+56     	; 0x1d8 <__vector_16+0x5a>
+	}
+
+	if (state == ON) {
+ 1a0:	80 91 12 01 	lds	r24, 0x0112	; 0x800112 <__data_end>
+ 1a4:	90 91 13 01 	lds	r25, 0x0113	; 0x800113 <__data_end+0x1>
+ 1a8:	01 97       	sbiw	r24, 0x01	; 1
+ 1aa:	41 f4       	brne	.+16     	; 0x1bc <__vector_16+0x3e>
+		PORTB &= ~(1 << PB4);
+ 1ac:	88 b3       	in	r24, 0x18	; 24
+ 1ae:	8f 7e       	andi	r24, 0xEF	; 239
+ 1b0:	88 bb       	out	0x18, r24	; 24
+		state = OFF;
+ 1b2:	10 92 13 01 	sts	0x0113, r1	; 0x800113 <__data_end+0x1>
+ 1b6:	10 92 12 01 	sts	0x0112, r1	; 0x800112 <__data_end>
+ 1ba:	09 c0       	rjmp	.+18     	; 0x1ce <__vector_16+0x50>
+		} else {
+		PORTB |= (1 << PB4);
+ 1bc:	88 b3       	in	r24, 0x18	; 24
+ 1be:	80 61       	ori	r24, 0x10	; 16
+ 1c0:	88 bb       	out	0x18, r24	; 24
+		state = ON;
+ 1c2:	81 e0       	ldi	r24, 0x01	; 1
+ 1c4:	90 e0       	ldi	r25, 0x00	; 0
+ 1c6:	90 93 13 01 	sts	0x0113, r25	; 0x800113 <__data_end+0x1>
+ 1ca:	80 93 12 01 	sts	0x0112, r24	; 0x800112 <__data_end>
+	}
+	TCNT0 = tone;
+ 1ce:	80 91 14 01 	lds	r24, 0x0114	; 0x800114 <tone>
+ 1d2:	90 91 15 01 	lds	r25, 0x0115	; 0x800115 <tone+0x1>
+ 1d6:	82 bf       	out	0x32, r24	; 50
+}
+ 1d8:	9f 91       	pop	r25
+ 1da:	8f 91       	pop	r24
+ 1dc:	0f 90       	pop	r0
+ 1de:	0f be       	out	0x3f, r0	; 63
+ 1e0:	0f 90       	pop	r0
+ 1e2:	1f 90       	pop	r1
+ 1e4:	18 95       	reti
+
+000001e6 <note_to_timer>:
+
+// MIDI 노트 넘버를 Timer 초기값으로 변환
+uint8_t note_to_timer(uint8_t note)
+{
+	switch (note) {
+ 1e6:	90 e0       	ldi	r25, 0x00	; 0
+ 1e8:	fc 01       	movw	r30, r24
+ 1ea:	fc 97       	sbiw	r30, 0x3c	; 60
+ 1ec:	ed 30       	cpi	r30, 0x0D	; 13
+ 1ee:	f1 05       	cpc	r31, r1
+ 1f0:	88 f4       	brcc	.+34     	; 0x214 <note_to_timer+0x2e>
+ 1f2:	ea 5b       	subi	r30, 0xBA	; 186
+ 1f4:	ff 4f       	sbci	r31, 0xFF	; 255
+ 1f6:	4a c0       	rjmp	.+148    	; 0x28c <__tablejump2__>
+		case 60: return DO_data;  // C4
+ 1f8:	82 e1       	ldi	r24, 0x12	; 18
+ 1fa:	08 95       	ret
+		case 62: return RE_data;  // D4
+		case 64: return MI_data;  // E4
+ 1fc:	83 e4       	ldi	r24, 0x43	; 67
+ 1fe:	08 95       	ret
+		case 65: return FA_data;
+ 200:	8e e4       	ldi	r24, 0x4E	; 78
+ 202:	08 95       	ret
+		case 67: return SOL_data;
+ 204:	81 e6       	ldi	r24, 0x61	; 97
+ 206:	08 95       	ret
+		case 69: return LA_data;
+ 208:	83 e7       	ldi	r24, 0x73	; 115
+ 20a:	08 95       	ret
+		case 71: return TI_data;
+ 20c:	82 e8       	ldi	r24, 0x82	; 130
+ 20e:	08 95       	ret
+		case 72: return HDO_data;
+ 210:	89 e8       	ldi	r24, 0x89	; 137
+ 212:	08 95       	ret
+		default: return SILENT;   // 나머지는 무음
+ 214:	80 e0       	ldi	r24, 0x00	; 0
+ 216:	08 95       	ret
+// MIDI 노트 넘버를 Timer 초기값으로 변환
+uint8_t note_to_timer(uint8_t note)
+{
+	switch (note) {
+		case 60: return DO_data;  // C4
+		case 62: return RE_data;  // D4
+ 218:	8c e2       	ldi	r24, 0x2C	; 44
+		case 69: return LA_data;
+		case 71: return TI_data;
+		case 72: return HDO_data;
+		default: return SILENT;   // 나머지는 무음
+	}
+}
+ 21a:	08 95       	ret
+
+0000021c <main>:
+
+int main()
+{
+	// UART0: PC 출력용
+	UBRR0H = 0;
+ 21c:	10 92 90 00 	sts	0x0090, r1	; 0x800090 <__TEXT_REGION_LENGTH__+0x7e0090>
+	UBRR0L = 8; // 115200bps
+ 220:	88 e0       	ldi	r24, 0x08	; 8
+ 222:	89 b9       	out	0x09, r24	; 9
+	UCSR0B = 0x18;
+ 224:	88 e1       	ldi	r24, 0x18	; 24
+ 226:	8a b9       	out	0x0a, r24	; 10
+	UCSR0C = 0x06;
+ 228:	86 e0       	ldi	r24, 0x06	; 6
+ 22a:	80 93 95 00 	sts	0x0095, r24	; 0x800095 <__TEXT_REGION_LENGTH__+0x7e0095>
+
+	// UART1: MIDI IN용
+	uart1_init();
+ 22e:	94 df       	rcall	.-216    	; 0x158 <uart1_init>
+
+	// Timer0 + 부저 세팅
+	DDRB = 0x10;          // B4 출력
+ 230:	80 e1       	ldi	r24, 0x10	; 16
+ 232:	87 bb       	out	0x17, r24	; 23
+	TCCR0 = 0x03;         // 32분주
+ 234:	83 e0       	ldi	r24, 0x03	; 3
+ 236:	83 bf       	out	0x33, r24	; 51
+	TIMSK = 0x01;         // Timer0 Overflow Interrupt Enable
+ 238:	81 e0       	ldi	r24, 0x01	; 1
+ 23a:	87 bf       	out	0x37, r24	; 55
+	TCNT0 = 0;
+ 23c:	12 be       	out	0x32, r1	; 50
+	uint8_t midi_note = 0;
+	uint8_t midi_velocity = 0;
+
+	while (1)
+	{
+		midi_status = uart1_receive();
+ 23e:	78 94       	sei
+ 240:	97 df       	rcall	.-210    	; 0x170 <uart1_receive>
+		put_hex(midi_status);
+ 242:	c8 2f       	mov	r28, r24
+ 244:	52 df       	rcall	.-348    	; 0xea <put_hex>
+
+		if ((midi_status & 0xF0) == 0x90) // Note On
+ 246:	c0 7f       	andi	r28, 0xF0	; 240
+		{
+			midi_note = uart1_receive();
+ 248:	c0 39       	cpi	r28, 0x90	; 144
+ 24a:	a9 f4       	brne	.+42     	; 0x276 <main+0x5a>
+			put_hex(midi_note);
+ 24c:	91 df       	rcall	.-222    	; 0x170 <uart1_receive>
+ 24e:	d8 2f       	mov	r29, r24
+
+			midi_velocity = uart1_receive();
+ 250:	4c df       	rcall	.-360    	; 0xea <put_hex>
+ 252:	8e df       	rcall	.-228    	; 0x170 <uart1_receive>
+			put_hex(midi_velocity);
+ 254:	c8 2f       	mov	r28, r24
+ 256:	49 df       	rcall	.-366    	; 0xea <put_hex>
+
+			if (midi_velocity != 0)
+ 258:	cc 23       	and	r28, r28
+ 25a:	41 f0       	breq	.+16     	; 0x26c <main+0x50>
+			tone = note_to_timer(midi_note);
+ 25c:	8d 2f       	mov	r24, r29
+ 25e:	c3 df       	rcall	.-122    	; 0x1e6 <note_to_timer>
+ 260:	90 e0       	ldi	r25, 0x00	; 0
+ 262:	90 93 15 01 	sts	0x0115, r25	; 0x800115 <tone+0x1>
+ 266:	80 93 14 01 	sts	0x0114, r24	; 0x800114 <tone>
+ 26a:	ea cf       	rjmp	.-44     	; 0x240 <main+0x24>
+			else
+			tone = SILENT;
+ 26c:	10 92 15 01 	sts	0x0115, r1	; 0x800115 <tone+0x1>
+		}
+		else if ((midi_status & 0xF0) == 0x80) // Note Off
+ 270:	10 92 14 01 	sts	0x0114, r1	; 0x800114 <tone>
+		{
+			midi_note = uart1_receive();
+ 274:	e5 cf       	rjmp	.-54     	; 0x240 <main+0x24>
+ 276:	c0 38       	cpi	r28, 0x80	; 128
+			put_hex(midi_note);
+ 278:	19 f7       	brne	.-58     	; 0x240 <main+0x24>
+ 27a:	7a df       	rcall	.-268    	; 0x170 <uart1_receive>
+
+			midi_velocity = uart1_receive();
+ 27c:	36 df       	rcall	.-404    	; 0xea <put_hex>
+ 27e:	78 df       	rcall	.-272    	; 0x170 <uart1_receive>
+			put_hex(midi_velocity);
+ 280:	34 df       	rcall	.-408    	; 0xea <put_hex>
+ 282:	10 92 15 01 	sts	0x0115, r1	; 0x800115 <tone+0x1>
+
+			tone = SILENT;
+ 286:	10 92 14 01 	sts	0x0114, r1	; 0x800114 <tone>
+ 28a:	da cf       	rjmp	.-76     	; 0x240 <main+0x24>
+
+0000028c <__tablejump2__>:
+ 28c:	ee 0f       	add	r30, r30
+ 28e:	ff 1f       	adc	r31, r31
+ 290:	00 24       	eor	r0, r0
+ 292:	00 1c       	adc	r0, r0
+ 294:	0b be       	out	0x3b, r0	; 59
+ 296:	07 90       	elpm	r0, Z+
+ 298:	f6 91       	elpm	r31, Z
+ 29a:	e0 2d       	mov	r30, r0
+ 29c:	09 94       	ijmp
+
+0000029e <_exit>:
+ 29e:	f8 94       	cli
+
+000002a0 <__stop_program>:
+ 2a0:	ff cf       	rjmp	.-2      	; 0x2a0 <__stop_program>
